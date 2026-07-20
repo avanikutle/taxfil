@@ -1,6 +1,8 @@
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/TaxfilApplication.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/AuthController.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/DocumentController.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/RecommendationController.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/UserProfileController.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/config/SecurityConfig.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/DocumentExtraction.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/FilingProfile.java
@@ -13,3 +15,4 @@
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/parser/TaxDocumentParser.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/repository/DocumentExtractionRepository.java
 /Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/repository/TaxDocumentRepository.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/repository/UserProfileRepository.java

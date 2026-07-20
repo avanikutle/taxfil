@@ -1,0 +1,613 @@
+{
+    "personalInfo": {
+        "fatherName": "VENKAT REDDY MEDHAK",
+        "orgFirmInfo": {
+            "AssesseeName": {
+                "SurNameOrOrgName": "PULA"
+            },
+            "DateOFFormOrIncorp": "1980-01-01",
+            "StatusOrCompanyType": "IND"
+        },
+        "address": {
+            "zipCode": "",
+            "localityOrArea": "MEDHAK",
+            "residenceNo": "6-2-1191/B/1",
+            "cityOrTownOrDistrict": "MEDHAK H.O",
+            "mobileNo": 8977271154,
+            "emailAddressSecondary": "l.LINGA@yahoo.co.in",
+            "mobileNoSec": 9440798801,
+            "emailAddress": "LINGA.MEDHAK@gmail.com",
+            "countryCodeMobile": 91,
+            "phone": {},
+            "countryCode": "91",
+            "roadOrStreet": "MEDHAK",
+            "pinCode": 508001,
+            "stateCode": "36",
+            "residenceName": "RAGVA Nagar(Old VT Colony)"
+        },
+        "assesseeName": {
+            "firstName": "LINGA REDDY",
+            "surNameOrOrgName": "MEDHAK"
+        },
+        "portugeseCC5A": "",
+        "assesseeVerName": "LINGA REDDY MEDHAK",
+        "capacity": "S",
+        "filingStatus": {
+            "residentialStatus": "RES"
+        },
+        "assesseVerPan": "ACLLP9947P",
+        "dob": "1983-01-05",
+        "aadhaarCardNo": "NxgxNzQ1Mzg1NDc5",
+        "pan": "ACLLP9947P",
+        "status": "I"
+    },
+    "Form10BC": null,
+    "orgFirmInfo": null,
+    "Form10BA": null,
+    "form10DA": null,
+    "form3CD": {
+        "PartAOI": {
+            "ScheduleTPSAFlg": "N",
+            "Amount": 0
+        }
+    },
+    "scheduleAL": null,
+    "form3CE": null,
+    "form26as": {
+        "tdsOnOthThanSals": {
+            "tdSonOthThanSal": [
+                {
+                    "taxDeductCreditDtls": {
+                        "taxClaimedOwnHands": 864,
+                        "taxDeductedOwnHands": 864
+                    },
+                    "TDSCreditName": "S",
+                    "sectionCode": "94A",
+                    "grossAmount": 8640,
+                    "headOfIncome": "OS",
+                    "employerOrDeductorOrCollectDetl": {
+                        "tan": "HYDR00288B",
+                        "employerOrDeductorOrCollecterName": "REGIONAL PROVIDENT FUND COMMISSIONER"
+                    }
+                },
+                {
+                    "taxDeductCreditDtls": {
+                        "taxClaimedOwnHands": 5085,
+                        "taxDeductedOwnHands": 5085
+                    },
+                    "TDSCreditName": "S",
+                    "sectionCode": "194",
+                    "grossAmount": 48600,
+                    "headOfIncome": "OS",
+                    "employerOrDeductorOrCollectDetl": {
+                        "tan": "BLRI01423C",
+                        "employerOrDeductorOrCollecterName": "INFOSYS LIMITED"
+                    }
+                },
+                {
+                    "taxDeductCreditDtls": {
+                        "taxClaimedOwnHands": 39,
+                        "taxDeductedOwnHands": 39
+                    },
+                    "TDSCreditName": "S",
+                    "sectionCode": "94K",
+                    "grossAmount": 391,
+                    "headOfIncome": "OS",
+                    "employerOrDeductorOrCollectDetl": {
+                        "tan": "MUMR14567A",
+                        "employerOrDeductorOrCollecterName": "NIPPON INDIA MUTUAL FUND"
+                    }
+                }
+            ]
+        },
+        "scheduleOS": {
+            "incOthThanOwnRaceHorse": {
+                "dividendGross": 75055,
+                "DividendOthThan22e": 75055
+            }
+        },
+        "persumptiveInc44ADA": {
+            "grsReceipt": 0
+        },
+        "tdsOnSalaries": {
+            "tdsOnSalary": [
+                {
+                    "totalTDSSal": 160943,
+                    "incChrgSal": 2412595,
+                    "employerOrDeductorOrCollectDetl": {
+                        "tan": "HYDW00345C",
+                        "employerOrDeductorOrCollecterName": "SSSSS SSSS INTERNATIONAL SOLUTIONS PRIVATE LIMITED"
+                    }
+                }
+            ]
+        },
+        "incomeDeductionsOthersInc": [
+            {
+                "othSrcOthAmount": 8640,
+                "othSrcNatureDesc": "IFD"
+            },
+            {
+                "othSrcOthAmount": 75055,
+                "othSrcNatureDesc": "DIV"
+            },
+            {
+                "othSrcOthAmount": 59878,
+                "othSrcNatureDesc": "SAV"
+            }
+        ],
+        "intrstFrmTermDeposit": 8640
+    },
+    "form10IBICID": null,
+    "otherSourceIncome": null,
+    "form10IE": null,
+    "form10CCE": null,
+    "form10CCF": null,
+    "form10CCD": null,
+    "itba": null,
+    "form64D": null,
+    "verification": {
+        "declaration": {
+            "fatherName": "VENKAT REDDY MEDHAK",
+            "assesseeVerPAN": "ACLLP9947P",
+            "assesseeVerName": "LINGA REDDY MEDHAK"
+        },
+        "capacity": "S"
+    },
+    "bankAccountDtls": [
+        {
+            "addtnlBankDetails": [
+                {
+                    "useForRefund": "true",
+                    "bankAccountNo": "31256417120",
+                    "bankName": "STATE BANK OF INDIA",
+                    "ifsccode": "SBIN0012971",
+                    "AccountType": "SB"
+                },
+                {
+                    "useForRefund": "true",
+                    "bankAccountNo": "895614256859",
+                    "bankName": "ICICI BANK LIMITED",
+                    "ifsccode": "ICIC0004345",
+                    "AccountType": "SB"
+                },
+                {
+                    "useForRefund": "true",
+                    "bankAccountNo": "05123654792988",
+                    "bankName": "HDFC BANK",
+                    "ifsccode": "HDFC0000445",
+                    "AccountType": "SB"
+                }
+            ]
+        }
+    ],
+    "form56F": null,
+    "insights": {
+        "cumulativeSalary": {
+            "perquisitesValue": 0,
+            "profitsInSalary": 0,
+            "salary": 2412595,
+            "salaryUpdateTimestamp": "1780559952000"
+        },
+        "salaries": {
+            "salary": [
+                {
+                    "nameOfEmployer": "SSSS SSS INTERNATIONAL SOLUTIONS PRIVATE LIMITED",
+                    "salarys": {
+                        "valueOfPerquisites": 0,
+                        "profitsinLieuOfSalary": 0,
+                        "salary": 2412595
+                    },
+                    "tanOfEmployer": "HYDW00345C"
+                }
+            ]
+        },
+        "intrstFrmSavingBank": 59878,
+        "scheduleOS": {
+            "incOthThanOwnRaceHorse": {
+                "dividendGross": 75055,
+                "DividendOthThan22e": 75055
+            }
+        },
+        "intrstFrmTermDeposit": 8640,
+        "incomeDeductionsOthersInc": [
+            {
+                "othSrcOthAmount": 8640,
+                "othSrcNatureDesc": "IFD"
+            },
+            {
+                "othSrcOthAmount": 75055,
+                "othSrcNatureDesc": "DIV"
+            },
+            {
+                "othSrcOthAmount": 59878,
+                "othSrcNatureDesc": "SAV"
+            }
+        ],
+        "UsrDeductUndChapVIAType": {
+            "Section80TTB": 8640
+        }
+    },
+    "form10CCB": null,
+    "form29b": null,
+    "scheduleCFL": {
+        "CarryFwdLossDetail": []
+    },
+    "filingStatus": {
+        "clauseiv7provisio139iDtls": [
+            {
+                "clauseiv7provisio139iAmount": 166931,
+                "clauseiv7provisio139iNature": "YES"
+            }
+        ],
+        "SeventhProvisio139": "Y",
+        "OptingNewTaxRegimeForm10IF": 2,
+        "receiptNo": "480484770200626",
+        "returnFileSec": 17,
+        "clauseiv7provisio139i": "Y",
+        "origRetFiledDate": "2026-06-20"
+    },
+    "form24q": {
+        "taxComputation": {
+            "section89": 0
+        },
+        "form24qTimestamp": "2026-05-29 01:13:30.296",
+        "usrDeductUndChapVIAType": {
+            "section80CCD1B": 0,
+            "section80CCDEmployeeOrSE": 0,
+            "section80TTA": 10000,
+            "section80C": 0,
+            "section80CCC": 0,
+            "section80E": 0,
+            "section80CCDEmployer": 0
+        },
+        "dedDetId24Q": "784913860",
+        "salaries": {
+            "salary": [
+                {
+                    "addressDetail": {
+                        "zipCode": "",
+                        "addDetail": "SURVEY NO. 66/1 BLD-1A,DIVYASREE NSL SEZ RAIDURGA VILLAGE SERILINGAMPALLI",
+                        "pinCode": "500032",
+                        "stateCode": "36",
+                        "cityOrTownOrDistrict": "HYDERABAD"
+                    },
+                    "nameOfEmployer": "SSS SSS INTERNATIONAL SOLUTIONS PRIVATE LIMITED",
+                    "salarys": {
+                        "natureOfSalary": {
+                            "othersIncDtls": [
+                                {
+                                    "othAmount": 2412595,
+                                    "natureDesc": "1"
+                                }
+                            ]
+                        },
+                        "salary": 2412595,
+                        "natureOfPerquisites": {
+                            "othersIncDtls": [
+                                {
+                                    "othAmount": 0,
+                                    "natureDesc": "NA"
+                                }
+                            ]
+                        },
+                        "natureOfProfitInLieuOfSalary": {
+                            "othersIncDtls": [
+                                {
+                                    "othAmount": 0,
+                                    "natureDesc": "NA"
+                                }
+                            ]
+                        }
+                    },
+                    "tanOfEmployer": "HPDW00345C"
+                }
+            ]
+        },
+        "incomeDeductions": {
+            "perquisitesValue": 0,
+            "entertainmentAlw16Ii": 0,
+            "professionalTaxUs16Iii": 0,
+            "totalIncomeChargeableUnHP": 0,
+            "profitsInSalary": 0,
+            "deductionUs16Ia": 75000,
+            "totalIncomeOfHP": 0,
+            "salary": 2412595
+        },
+        "allwncExemptUs10DtlsType": [
+            {
+                "salOthAmount": 1396806,
+                "salNatureDesc": "10(10)"
+            },
+            {
+                "salOthAmount": 328461,
+                "salNatureDesc": "10(10AA)"
+            }
+        ],
+        "intrstFrmSavingBank": 59878,
+        "scheduleEA10_13A": {
+            "actlHRARecv": 0
+        },
+        "TotalAllwncExemptUs10": 1725267,
+        "PensionerFlag": "N",
+        "isActive": false
+    },
+    "partAGEN2": null,
+    "ScheduleEI": null,
+    "Form10A": null,
+    "Form10IFA": {
+        "Form10IFAAckNo": 0,
+        "ReturnFiling115BAE": "N",
+        "filedForm10IFA": "N"
+    },
+    "ais": null,
+    "ScheduleESOP": {
+        "ScheduleESOP2223_Type": {
+            "AssessmentYear": "",
+            "TaxDeferredBFEarlierAY": 0
+        },
+        "ScheduleESOP2425_Type": {
+            "AssessmentYear": "",
+            "TaxDeferredBFEarlierAY": 0
+        },
+        "ScheduleESOP2122_Type": {
+            "AssessmentYear": "",
+            "TaxDeferredBFEarlierAY": 0
+        },
+        "ScheduleESOP2324_Type": {
+            "AssessmentYear": "",
+            "TaxDeferredBFEarlierAY": 0
+        },
+        "ScheduleESOP2526_Type": {
+            "AssessmentYear": null,
+            "TaxDeferredBFEarlierAY": null
+        }
+    },
+    "formCCBA": null,
+    "auditInfo": null,
+    "incDeductionsOthIncCPC": null,
+    "formCCBD": null,
+    "formCCBC": null,
+    "formCCBB": null,
+    "form67": null,
+    "assesseeRep": null,
+    "form66": null,
+    "form10E": null,
+    "Schedule80RA": null,
+    "Form10IA": null,
+    "Schedule80G": null,
+    "form64A": null,
+    "Form10AB": null,
+    "Form10IEA": null,
+    "form10IF": {
+        "newTaxRegime": "N"
+    },
+    "form10AC": null,
+    "form10BOR10BB": null,
+    "natOfBus": null,
+    "filingReturn": null,
+    "lastFiledITR": {
+        "foreignBankDetails": [],
+        "usrDeductUndChapVIAType": {},
+        "incFrmBusOrProf": "N",
+        "benefitUs115HFlg": "N",
+        "scheduleAMTC": {
+            "scheduleAMTCDtls": [
+                {
+                    "gross": 0,
+                    "assYr": "2013-14",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2014-15",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2015-16",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2016-17",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2017-18",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2018-19",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2019-20",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2020-21",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2021-22",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2022-23",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2023-24",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2024-25",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                },
+                {
+                    "gross": 0,
+                    "assYr": "2025-26",
+                    "amtCreditSetOfEy": 0,
+                    "amtCreditFwd": 0
+                }
+            ]
+        },
+        "scheduleAL": {
+            "ImmovableDetails": [],
+            "MovableAsset": {
+                "CashInHand": 0,
+                "DepositsInBank": 0,
+                "InsurancePolicies": 0,
+                "JewelleryBullionEtc": 0,
+                "SharesAndSecurities": 0,
+                "ArchCollDrawPaintSulpArt": 0,
+                "VehiclYachtsBoatsAircrafts": 0,
+                "LoansAndAdvancesGiven": 0
+            }
+        },
+        "totalNumOfMonths": 0,
+        "scheduleHP": {
+            "propertyDetails": [
+                {
+                    "rentdetails": {
+                        "section24B": {
+                            "section24BDtls": []
+                        }
+                    }
+                }
+            ]
+        },
+        "compDirectorPrvYrFlg": "N",
+        "scheduleEA10_13A": {
+            "placeofwork": null
+        },
+        "scheduleMATC": {},
+        "scheduleFA": {
+            "detailsImmovableProperty": [],
+            "detailsForiegnBank": [],
+            "detailsOfTrustOutIndiaTrustee": [],
+            "detailsFinancialInterest": [],
+            "detailsOfAccntsHvngSigningAuth": [],
+            "dtlsForeignCashValueInsurance": [],
+            "detailsOfOthSourcesIncOutsideIndia": [],
+            "dtlsForeignCustodialAcc": [],
+            "dtlsForeignEquityDebtInterest": [],
+            "detailsOthAssets": []
+        },
+        "natOfEmployment": [
+            "OTH"
+        ],
+        "AuditInfo": {
+            "AuditReportDetails": []
+        },
+        "scheduleDOA": {
+            "ships": {
+                "Rate20": {
+                    "DepreciationDetail": {}
+                }
+            },
+            "intangibleAssets": {
+                "Rate25": {
+                    "DepreciationDetail": {}
+                }
+            },
+            "land": {
+                "DepreciationDetail": {}
+            },
+            "building": {
+                "Rate5": {
+                    "DepreciationDetail": {}
+                },
+                "Rate10": {
+                    "DepreciationDetail": {}
+                },
+                "Rate40": {
+                    "DepreciationDetail": {}
+                }
+            },
+            "furnitureFittings": {
+                "Rate10": {
+                    "DepreciationDetail": {}
+                }
+            }
+        },
+        "schedule80D": {
+            "Sec80DSelfFamSrCtznHealth": {
+                "SeniorCitizenFlag": null,
+                "ParentSeniorCitizenFlag": null
+            }
+        },
+        "assetOutIndiaFlag": "NO",
+        "scheduleUD": [],
+        "scheduleSPI": {
+            "specifiedPerson": []
+        },
+        "scheduleTCS": {
+            "tcs": []
+        },
+        "filingStatus": {
+            "ResidentialStatus": "RES",
+            "FiiFpiFlag": "N",
+            "OptingTaxation115BAENo": "N",
+            "ReturnFiling115BAE_24_25": "N",
+            "OptingTaxation115BAEYes": "N"
+        },
+        "heldUnlistedEqShrPrYrFlg": "N",
+        "scheduleEI": {
+            "unabAgriLossPrev8": 0
+        },
+        "scheduleDPM": {
+            "PlantMachinery": {
+                "Rate40": {
+                    "DepreciationDetail": {}
+                },
+                "Rate30": {
+                    "DepreciationDetail": {}
+                },
+                "Rate45": {
+                    "depreciationDetail": {
+                        "totalDepreciation": null,
+                        "capGainUs50": null,
+                        "fullRateDeprAmt": null,
+                        "depDisAllowUs38_2": null,
+                        "wdvlastDay": null,
+                        "realizationTotalPeriod": null,
+                        "proportionateAggDepreciation": null,
+                        "addlnDeprOnLessThan180DayAdditions": null,
+                        "addlnDeprOnGT180DayAdditions": null,
+                        "wdvfirstDay": null,
+                        "depreciationAtFullRate": null,
+                        "netAggregateDepreciation": null,
+                        "expdrOnTrforSaleAsset": null
+                    }
+                },
+                "Rate15": {
+                    "DepreciationDetail": {}
+                }
+            }
+        },
+        "schedule5A2014": {}
+    },
+    "form3CEA": null,
+    "form3CEB": null
+}
