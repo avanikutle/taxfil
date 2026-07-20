@@ -28,9 +28,9 @@ public class Form16PdfParser implements TaxDocumentParser {
     }
 
     @Override
-    public Double calculateConfidence(Map<String, Object> parsedFields, String rawText) {
+    public java.math.BigDecimal calculateConfidence(Map<String, Object> parsedFields, String rawText) {
         // Simple mock confidence scoring
-        return parsedFields.size() > 2 ? 85.5 : 40.0;
+        return java.math.BigDecimal.valueOf(parsedFields.size() > 2 ? 85.5 : 40.0);
     }
 
     private String extractMockValue(String text, String key) {

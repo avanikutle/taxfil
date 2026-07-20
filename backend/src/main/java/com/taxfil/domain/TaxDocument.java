@@ -1,10 +1,8 @@
 package com.taxfil.domain;
 
 import jakarta.persistence.*;
-import lombok.Data;
 import java.time.LocalDateTime;
 
-@Data
 @Entity
 @Table(name = "tax_document")
 public class TaxDocument {
@@ -30,4 +28,19 @@ public class TaxDocument {
 
     @Column(name = "uploaded_at", insertable = false, updatable = false)
     private LocalDateTime uploadedAt;
+
+    public Integer getId() { return id; }
+    public void setId(Integer id) { this.id = id; }
+    public FilingProfile getFilingProfile() { return filingProfile; }
+    public void setFilingProfile(FilingProfile filingProfile) { this.filingProfile = filingProfile; }
+    public String getFileName() { return fileName; }
+    public void setFileName(String fileName) { this.fileName = fileName; }
+    public String getFilePath() { return filePath; }
+    public void setFilePath(String filePath) { this.filePath = filePath; }
+    public String getDocumentType() { return documentType; }
+    public void setDocumentType(String documentType) { this.documentType = documentType; }
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+    public LocalDateTime getUploadedAt() { return uploadedAt; }
+    public void setUploadedAt(LocalDateTime uploadedAt) { this.uploadedAt = uploadedAt; }
 }

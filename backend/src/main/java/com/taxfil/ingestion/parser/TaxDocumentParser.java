@@ -5,5 +5,5 @@ import java.util.Map;
 public interface TaxDocumentParser {
     boolean supports(String documentType);
     Map<String, Object> parse(String rawText);
-    Double calculateConfidence(Map<String, Object> parsedFields, String rawText);
+    java.math.BigDecimal calculateConfidence(Map<String, Object> parsedFields, String rawText);
 }

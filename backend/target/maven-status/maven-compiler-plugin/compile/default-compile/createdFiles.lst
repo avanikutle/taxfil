@@ -1,0 +1,15 @@
+com/taxfil/ingestion/parser/Form16PdfParser.class
+com/taxfil/domain/DocumentExtraction.class
+com/taxfil/domain/TaxDocument.class
+com/taxfil/domain/UserProfile.class
+com/taxfil/ingestion/DocumentClassifier.class
+com/taxfil/ingestion/DocumentIngestionService.class
+com/taxfil/ingestion/PdfTextExtractor.class
+com/taxfil/repository/DocumentExtractionRepository.class
+com/taxfil/domain/FilingProfile.class
+com/taxfil/api/DocumentController.class
+com/taxfil/TaxfilApplication.class
+com/taxfil/api/RecommendationController.class
+com/taxfil/config/SecurityConfig.class
+com/taxfil/repository/TaxDocumentRepository.class
+com/taxfil/ingestion/parser/TaxDocumentParser.class

@@ -1,13 +1,11 @@
 package com.taxfil.domain;
 
 import jakarta.persistence.*;
-import lombok.Data;
 import java.time.LocalDateTime;
 import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;
 import java.util.Map;
 
-@Data
 @Entity
 @Table(name = "document_extraction")
 public class DocumentExtraction {
@@ -27,7 +25,7 @@ public class DocumentExtraction {
     private Map<String, Object> parsedCandidates;
 
     @Column(name = "confidence_score")
-    private Double confidenceScore;
+    private java.math.BigDecimal confidenceScore;
 
     @Column(name = "review_status")
     private String reviewStatus; // PENDING_REVIEW, CONFIRMED, REJECTED
@@ -41,4 +39,23 @@ public class DocumentExtraction {
 
     @Column(name = "updated_at", insertable = false, updatable = false)
     private LocalDateTime updatedAt;
+
+    public Integer getId() { return id; }
+    public void setId(Integer id) { this.id = id; }
+    public TaxDocument getDocument() { return document; }
+    public void setDocument(TaxDocument document) { this.document = document; }
+    public String getRawText() { return rawText; }
+    public void setRawText(String rawText) { this.rawText = rawText; }
+    public Map<String, Object> getParsedCandidates() { return parsedCandidates; }
+    public void setParsedCandidates(Map<String, Object> parsedCandidates) { this.parsedCandidates = parsedCandidates; }
+    public java.math.BigDecimal getConfidenceScore() { return confidenceScore; }
+    public void setConfidenceScore(java.math.BigDecimal confidenceScore) { this.confidenceScore = confidenceScore; }
+    public String getReviewStatus() { return reviewStatus; }
+    public void setReviewStatus(String reviewStatus) { this.reviewStatus = reviewStatus; }
+    public Map<String, Object> getValidationIssues() { return validationIssues; }
+    public void setValidationIssues(Map<String, Object> validationIssues) { this.validationIssues = validationIssues; }
+    public LocalDateTime getCreatedAt() { return createdAt; }
+    public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
+    public LocalDateTime getUpdatedAt() { return updatedAt; }
+    public void setUpdatedAt(LocalDateTime updatedAt) { this.updatedAt = updatedAt; }
 }

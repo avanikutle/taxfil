@@ -39,7 +39,7 @@ public class DocumentIngestionService {
 
         // 4. Parsing and Field Extraction
         Map<String, Object> parsedFields = null;
-        Double confidenceScore = 0.0;
+        java.math.BigDecimal confidenceScore = java.math.BigDecimal.ZERO;
 
         for (TaxDocumentParser parser : parsers) {
             if (parser.supports(docType)) {
