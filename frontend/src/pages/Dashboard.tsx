@@ -1,4 +1,5 @@
 import DocumentImport from '../components/DocumentImport';
+import PersonalInfo from '../components/PersonalInfo';
 
 export default function Dashboard() {
   return (
@@ -16,6 +17,7 @@ export default function Dashboard() {
       
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="col-span-2 space-y-6">
+          <PersonalInfo />
           <div className="bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 p-6">
             <h2 className="text-xl font-bold mb-4">Income Sources</h2>
             <div className="space-y-3">
