@@ -1,3 +1,5 @@
+import DocumentImport from '../components/DocumentImport';
+
 export default function Dashboard() {
   return (
     <div className="mt-8">
@@ -25,6 +27,7 @@ export default function Dashboard() {
               ))}
             </div>
           </div>
+          <DocumentImport />
         </div>
         <div className="space-y-6">
           <div className="bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 p-6">
