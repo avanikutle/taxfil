@@ -1,0 +1,15 @@
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/TaxfilApplication.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/DocumentController.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/api/RecommendationController.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/config/SecurityConfig.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/DocumentExtraction.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/FilingProfile.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/TaxDocument.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/domain/UserProfile.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/DocumentClassifier.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/DocumentIngestionService.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/PdfTextExtractor.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/parser/Form16PdfParser.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/ingestion/parser/TaxDocumentParser.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/repository/DocumentExtractionRepository.java
+/Users/birsa/dev/tax/taxfil/backend/src/main/java/com/taxfil/repository/TaxDocumentRepository.java
