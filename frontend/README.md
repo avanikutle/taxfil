@@ -1,32 +1,34 @@
-# React + TypeScript + Vite
+# TaxFil Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This is the frontend client for the **TaxFil** web application. It provides a premium, secure, and intuitive interface for Indian taxpayers to prepare their Income Tax Returns for AY 2026-27.
 
-Currently, two official plugins are available:
+## Key Architecture
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React + Vite**: Fast, modern frontend tooling.
+- **Tailwind CSS**: Utility-first styling utilized heavily for glassmorphism, responsive layouts, and a clean "financial" aesthetic.
+- **Hybrid UI Pattern**: A custom architectural pattern where all data entry screens support three modes simultaneously:
+  - View/Imported mode (shows provenance badges like `Prefill JSON` or `Manual`)
+  - Edit mode (to override imported values)
+- **Component Driven**: Reusable components like `DocumentImport.tsx` handles drag-and-drop file uploads, PDF password unlocking flows, and API integration.
 
-## React Compiler
+## Available Scripts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+In the project directory, you can run:
 
-## Expanding the Oxlint configuration
+### `npm install`
+Installs all required dependencies.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### `npm run dev`
+Runs the app in development mode.
+Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
+The page will reload if you make edits.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### `npm run build`
+Builds the app for production to the `dist` folder.
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Routing
+- `/`: Onboarding screen (routes to `/login` if no active session)
+- `/login`: PAN-based authentication
+- `/wizard`: The ITR form recommendation questionnaire
+- `/dashboard`: The main Filing Workspace containing Personal Info, Income Sources, and the Document Review screens.
